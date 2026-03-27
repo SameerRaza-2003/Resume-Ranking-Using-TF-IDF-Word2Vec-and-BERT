@@ -1,0 +1,17 @@
+# Backend application dependencies
+
+pandas
+numpy
+fastapi
+uvicorn
+python-multipart
+nltk
+gensim
+scikit-learn
+python-dotenv
+docx2txt
+requests
+rank_bm25
+sentence-transformers
+openai
+pdfplumber
